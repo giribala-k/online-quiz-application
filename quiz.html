@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    
+    <h2>Quiz App</h2>
+<h3 id="timer">Time Left: 60s</h3>
+    <button onclick="logout()">Logout</button>
+
+    <div id="quiz"></div>
+
+    <button onclick="submitQuiz()">Submit</button>
+
+    <h3 id="score"></h3>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+// 🔐 check login
+if(!localStorage.getItem("user")) {
+    window.location.href = "login.html";
+}
+
+// logout
+function logout() {
+    localStorage.removeItem("user");
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

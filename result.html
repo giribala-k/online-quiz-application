@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Quiz Result</h2>
+
+    <h3 id="result"></h3>
+
+    <button onclick="goHome()">Go to Login</button>
+</div>
+
+<script>
+let score = localStorage.getItem("score");
+let total = localStorage.getItem("total");
+
+document.getElementById("result").innerText =
+    "Your Score: " + score + " / " + total;
+
+function goHome() {
+    localStorage.clear();
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
